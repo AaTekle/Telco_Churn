@@ -56,4 +56,4 @@ In this project, I applied a **Logistic Regression Model** to predict customer c
 ---
 
 ## Results
-The Logistic Regression model performed moderately well, with average accuracy. Recall for the churn class was relatively low, indicating room for improvement. Feature Engineering and Hyperparamer Tuning algorithms could be used to improve accuracy.
+The Logistic Regression model performed well, with average accuracy. Recall for the churn class was low (room for improvement).

@@ -48,7 +48,7 @@ In this project, I applied a **Logistic Regression Model** to predict customer c
 | Recall        | 94%             | 39%          |
 | F1-Score      | 87%             | 50%          |
 
-**Weighted Accuracy:** The model achieved an overall accuracy of **79%**.
+**Weighted Accuracy:** The model's overall accuracy was **79%**.
 
 ### 8. **ROC Curve**
 - The **Receiver Operating Characteristic (ROC) Curve** was plotted to visualize the trade-off between true positive and false positive rates.
